@@ -1,3 +1,9 @@
+## [1.24.1](https://github.com/MuhammadAhmadSharif/morphe-patches/compare/v1.24.0...v1.24.1) (2026-12-19)
+
+### 🐛 Bug Fixes
+
+* configure patch source for MuhammadAhmadSharif/morphe-patches ([55be172](https://github.com/MuhammadAhmadSharif/morphe-patches/commit/55be1722f9b52f48605124bd27cdbfc0f78d9b1e))
+
 ## [1.24.0](https://github.com/rushiforai/morphe-patches/compare/v1.23.1...v1.24.0) (2026-12-16)
 
 ### 🐛 Bug Fixes
