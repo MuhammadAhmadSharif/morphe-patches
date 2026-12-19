@@ -2,26 +2,22 @@
 <img src="patches-bundle.png" width="190">
 </p>
 
-# 👋🧩 Doom's Morphe Patches
+# 👋🧩 Ahmad's Morphe Patches
 <p align="center">
 
-![GitHub Release](https://img.shields.io/github/v/release/rushiranpise/morphe-patches?style=for-the-badge)
-![License](https://img.shields.io/github/license/rushiranpise/morphe-patches?style=for-the-badge)
-![GitHub Stars](https://img.shields.io/github/stars/rushiranpise/morphe-patches?style=for-the-badge)
-![GitHub Forks](https://img.shields.io/github/forks/rushiranpise/morphe-patches?style=for-the-badge)
-![GitHub Issues](https://img.shields.io/github/issues/rushiranpise/morphe-patches?style=for-the-badge)
-![Active GitHub Discussions](https://img.shields.io/github/discussions-search/rushiranpise/morphe-patches?query=is%3Aopen&style=for-the-badge&label=active%20discussions)
+![GitHub Release](https://img.shields.io/github/v/release/MuhammadAhmadSharif/morphe-patches?style=for-the-badge)
+![License](https://img.shields.io/github/license/MuhammadAhmadSharif/morphe-patches?style=for-the-badge)
+![GitHub Stars](https://img.shields.io/github/stars/MuhammadAhmadSharif/morphe-patches?style=for-the-badge)
+![GitHub Forks](https://img.shields.io/github/forks/MuhammadAhmadSharif/morphe-patches?style=for-the-badge)
+![GitHub Issues](https://img.shields.io/github/issues/MuhammadAhmadSharif/morphe-patches?style=for-the-badge)
+![Active GitHub Discussions](https://img.shields.io/github/discussions-search/MuhammadAhmadSharif/morphe-patches?query=is%3Aopen&style=for-the-badge&label=active%20discussions)
 
 </p>
 <br/>
 
 > [!NOTE]
 >
-> *Just some patches I make in my free time, with a little(most :p) help from AI.*
->
-> Patch requests are always welcome, **but please read the [new announcement](https://github.com/rushiranpise/morphe-patches/discussions/71) before opening an issue!**
->
-> If you find this project useful and want to help support its development, consider [donating](#donate). :pray:
+> *Custom fork of Morphe patches maintained by MuhammadAhmadSharif.*
 
 <br/>
 
@@ -35,7 +31,6 @@ Everything here is AI‑generated (mostly for fun and learning), then tested eno
 - [Reporting bugs](#reporting-bugs)
 - [Patches list](#-patches-list)
 - [FAQ](#faq)
-- [Donate](#donate)
 - [Disclaimer](#disclaimer)
 
 ## ❓ About
@@ -59,10 +54,10 @@ Open an issue — I might get to it when I'm bored.
 
 Useful links:
 
-- [Bug report](https://github.com/rushiranpise/morphe-patches/issues/new?template=bug_report.yml)
-- [Patch broken after app update](https://github.com/rushiranpise/morphe-patches/issues/new?template=patch_broken_after_update.yml)
-- [Enhancement request](https://github.com/rushiranpise/morphe-patches/issues/new?template=enhancement_request.yml)
-- [App request discussion](https://github.com/rushiranpise/morphe-patches/discussions/new?category=app-requests)
+- [Bug report](https://github.com/MuhammadAhmadSharif/morphe-patches/issues/new?template=bug_report.yml)
+- [Patch broken after app update](https://github.com/MuhammadAhmadSharif/morphe-patches/issues/new?template=patch_broken_after_update.yml)
+- [Enhancement request](https://github.com/MuhammadAhmadSharif/morphe-patches/issues/new?template=enhancement_request.yml)
+- [App request discussion](https://github.com/MuhammadAhmadSharif/morphe-patches/discussions/new?category=app-requests)
 
 Before requesting a patch:
 
@@ -73,9 +68,9 @@ Before requesting a patch:
 
 ## How to use these patches
 
-Click here to add these patches to Morphe: https://morphe.software/add-source?github=rushiranpise/morphe-patches
+Click here to add these patches to Morphe: https://morphe.software/add-source?github=MuhammadAhmadSharif/morphe-patches
 
-Or manually add this repository URL as a patch source in Morphe: https://github.com/rushiranpise/morphe-patches
+Or manually add this repository URL as a patch source in Morphe: https://github.com/MuhammadAhmadSharif/morphe-patches
 
 The latest generated patch source release and channel are shown at the top of the [patches list](#-patches-list).
 
@@ -328,12 +323,12 @@ Bug reports must include:
 
 ### 📙 Contributing
 
-Thank you for considering contributing to Rushi's Morphe Patches.  
+Thank you for considering contributing to Ahmad's Morphe Patches.  
 You can find the contribution guidelines [here](CONTRIBUTING.md).
 
 ### 🛠️ Building
 
-To build Rushi's Morphe Patches,
+To build Ahmad's Morphe Patches,
 you can follow the [Morphe documentation](https://github.com/MorpheApp/morphe-documentation).
 
 > **Note:** Not all apps can be patched. Server-side features (AI, cloud sync, server-validated subscriptions) cannot be bypassed.
@@ -360,43 +355,6 @@ Maybe? Each patch is different, and many features use server-side functionality 
 ### You haven't completed my patch request.. Did you not see it? / Did you forget? / Why do you hate me?
 I did see it. I haven't forgotten. We're good, bro. I'm a one-person "team" who does this stuff in my free time. If it's within my technical capabilities, I'll get around to it at some point.
 
-## ❤️ Donate
-
-Donations are **completely optional**. There is no requirement to contribute using the project, reporting bugs, sharing feedback, and helping the community are already greatly appreciated.
-
-I'm a **full-time student** (read: perpetually broke 😅). Maintaining these patches comes with costs like AI subscription bills, late-night debugging sessions, and way too much coffee.
-
-If you find this project useful and would like to support its development, a small donation would genuinely help me keep things running (and keep the AI subscriptions active).
-
-<details>
-<summary><strong>Show donation methods</strong></summary>
-
-<br>
-
-### 🎁 Google Play Gift Card
-
-1. Visit **https://play.google.com/store/giftcards**
-2. Select a gift card value or enter a custom amount.
-3. Choose **Email** as the delivery method.
-4. Send it to **rushiranpise17@gmail.com**.
-5. Optionally include your name and a short gift message.
-
-### 🇮🇳 Google Pay (UPI)
-
-`rushiranpise17-2@okaxis`
-
-### 💳 PayPal
-
-`rushiforai@gmail.com`
-
-### 🇺🇸 Zelle
-
-`rushiranpise17@gmail.com`
-
-</details>
-
-Even a small amount makes a difference. Thank you for supporting the project! 🙏
-
 ## 📩 Developers
 
 If you're an app developer and have concerns about a patch, feel free to contact me or submit a takedown request.
@@ -411,7 +369,7 @@ I'm happy to discuss issues and will review reasonable requests in good faith.
 >
 > - This project is **not affiliated** with any of the app developers listed above.
 > - Use these patches **at your own risk**. The author is not responsible for any consequences.
-> - If you are a developer or rights holder and believe this project infringes on your rights, please [submit a takedown request](https://github.com/rushiranpise/morphe-patches/issues/new?template=takedown-request.yml) and the relevant patches will be **promptly removed**.
+> - If you are a developer or rights holder and believe this project infringes on your rights, please [submit a takedown request](https://github.com/MuhammadAhmadSharif/morphe-patches/issues/new?template=takedown-request.yml) and the relevant patches will be **promptly removed**.
 > - Users are encouraged to **support developers** by purchasing legitimate subscriptions if they find the apps useful.
 
 ## ❤️ Credits
@@ -419,10 +377,11 @@ I'm happy to discuss issues and will review reasonable requests in good faith.
 Thanks to:
 
 - [Morphe](https://github.com/MorpheApp/)
+- [Doom's Morphe Patches](https://github.com/rushiranpise/morphe-patches)
 - [Revanced](https://github.com/revanced)
 - Contributors
 - Everyone who reports bugs and tests patches
 
 ## 📜 License
 
-Rushi's Morphe Patches are licensed under the [GNU General Public License v3.0](LICENSE)
+Ahmad's Morphe Patches are licensed under the [GNU General Public License v3.0](LICENSE)

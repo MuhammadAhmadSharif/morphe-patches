@@ -1,13 +1,13 @@
-group = "app.rushiranpise.morphe-patches"
+group = "app.muhammadahmadsharif.morphe-patches"
 
 patches {
     about {
-        name = "Doom's Morphe Patches"
-        description = "New mask, same task. All patches answer to Doom."
-        source = "https://github.com/rushiranpise/morphe-patches"
-        author = "rushiranpise"
-        contact = "https://github.com/rushiranpise"
-        website = "https://morphe.software/add-source?github=rushiranpise/morphe-patches"
+        name = "Ahmad's Morphe Patches"
+        description = "Custom Morphe patches maintained by MuhammadAhmadSharif."
+        source = "https://github.com/MuhammadAhmadSharif/morphe-patches"
+        author = "MuhammadAhmadSharif"
+        contact = "https://github.com/MuhammadAhmadSharif"
+        website = "https://morphe.software/add-source?github=MuhammadAhmadSharif/morphe-patches"
         license = "GPLv3"
     }
 }
